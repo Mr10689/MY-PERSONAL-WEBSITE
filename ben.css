@@ -80,6 +80,45 @@ img {
     border: 5px solid var(--accent-bg);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
+/* --- MOBILE LAYOUT RESPONSIVENESS --- */
+@media (max-width: 768px) {
+  
+  /* 1. Fix the Navigation: Stacks horizontal links vertically */
+  nav, .nav-container, .navbar {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 15px !important;
+    padding: 10px 0;
+  }
+
+  /* 2. Fix Images: Stops them from spilling off the side of the screen */
+  img {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block;
+    margin: 10px auto;
+  }
+
+  /* 3. Fix Layout Containers: Forces side-by-side elements to stack neatly */
+  .container, .main-content, .wrapper, section {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 15px !important;
+    box-sizing: border-box;
+    display: block !important;
+  }
+
+  /* 4. Fix Fonts: Prevents giant desktop headings from taking up the whole screen */
+  h1 {
+    font-size: 1.8rem !important;
+    text-align: center;    
+  }
+  h2 {
+    font-size: 1.5rem !important;
+    text-align: center;
+  }
+}
 
 
 
