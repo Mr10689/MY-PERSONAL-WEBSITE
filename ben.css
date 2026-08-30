@@ -1,0 +1,85 @@
+body{
+    background-color: #c9bebe;
+
+}
+
+:root {
+    --accent-bg: rgb(63, 63, 138);
+    --accent-text: rgb(127, 127, 204);
+}
+
+h1{
+    text-align: center; font-size: xx-large; color: rgb(3, 3, 3); padding: 20px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;   
+font-weight: bold;}
+nav a{ color: var(--accent-text); border: 20 px; text-decoration: none; font-size: large; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; padding: 20px; font-weight: bold; 
+background-color: var(--accent-bg); width: 30px;
+}
+p{
+    font-size: x-large; color: rgb(43, 42, 42); padding: 20px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+button, .button-link{
+    display: block;
+    margin: 30px auto;
+    background-color: var(--accent-bg); color: var(--accent-text); font-size: large; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; padding: 20px; font-weight: bold; width: 300px; height: 100px;
+    text-align:center;
+    text-decoration: none;
+    border-radius: 8px;
+    line-height: 60px;
+}
+
+body.contact-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.contact-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 360px;
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 18px 24px;
+    background-color: var(--accent-bg);
+    color: var(--accent-text);
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+}
+
+.about-page img,
+img {
+    display: block;
+    margin: 20px auto;
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--accent-bg);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+
