@@ -118,6 +118,75 @@ img {
     font-size: 1.5rem !important;
     text-align: center;
   }
+/* Mobile layout rules (phones only - laptop stays untouched) */
+@media (max-width: 768px) {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 16px;
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  /* Fixes the top purple navigation bar so tabs never overlap */
+  nav, header, ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+    padding: 0;
+    margin: 0 0 20px 0;
+    position: static;
+  }
+
+  nav a, ul li, ul li a {
+    float: none;
+    display: inline-block;
+    margin: 0;
+    padding: 8px 12px;
+    font-size: 14px;
+    line-height: 1.2;
+  }
+
+  /* Keeps headings and paragraphs clean and readable */
+  h1, h2 {
+    font-size: 24px;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  p {
+    font-size: 16px;
+    line-height: 1.6;
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  /* Keeps your profile photo centered and properly sized */
+  img {
+    display: block;
+    max-width: 180px;
+    height: auto;
+    margin: 15px auto;
+  }
+
+  /* Keeps your purple action button centered and properly sized */
+  button, .btn, a[class*="btn"] {
+    display: block;
+    width: 85%;
+    max-width: 280px;
+    margin: 24px auto;
+    padding: 14px 16px;
+    text-align: center;
+    font-size: 14px;
+  }
 }
 
 
